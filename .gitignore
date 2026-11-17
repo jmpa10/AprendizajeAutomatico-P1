@@ -1,0 +1,45 @@
+# ---------------------------------------------------------------
+# Entorno virtual de Python (cada uno se crea el suyo con pip)
+# ---------------------------------------------------------------
+.venv/
+venv/
+env/
+
+# ---------------------------------------------------------------
+# Ficheros generados automáticamente por Python
+# ---------------------------------------------------------------
+__pycache__/
+*.py[cod]
+
+# ---------------------------------------------------------------
+# Jupyter: copias de seguridad automáticas de los notebooks
+# ---------------------------------------------------------------
+.ipynb_checkpoints/
+
+# ---------------------------------------------------------------
+# macOS y editores
+# ---------------------------------------------------------------
+.DS_Store
+.vscode/
+.idea/
+
+# ---------------------------------------------------------------
+# Credenciales (por ejemplo, la API key de Kaggle). NUNCA a GitHub
+# ---------------------------------------------------------------
+kaggle.json
+.env
+
+# ---------------------------------------------------------------
+# Modelos entrenados guardados en disco (pueden ocupar mucho)
+# ---------------------------------------------------------------
+*.pkl
+*.joblib
+
+# ---------------------------------------------------------------
+# Datos de la competición (descomentar si no deben subirse;
+# como ya están en el repo, además hay que hacer:
+#   git rm --cached cardio_risk_train.csv cardio_risk_test.csv sample_submission.csv)
+# ---------------------------------------------------------------
+# cardio_risk_train.csv
+# cardio_risk_test.csv
+# sample_submission.csv
